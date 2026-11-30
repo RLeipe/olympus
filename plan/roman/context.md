@@ -38,13 +38,15 @@ Read this at the start of every planning session. Keep it current and short.
 - Intervals: wants to actually do them; records them with laps on the Garmin.
 
 ## Current injuries
-- Grade 2 ankle sprain on 12 Nov 2026 (big oedema). Probably no running for the rest of
-  2026. Nothing that loads or angles the ankle: no bodyweight leg exercises, no plank yet,
-  no standing rows, curls only seated (preacher) for now. Fine: standing overhead press
-  (load straight from above), sit-ups with the feet hooked (the hook sits on the lower
-  leg). Step down from the pull-up bar, never jump.
-- Deep cut in the hand (12 Nov), closed on 15 Nov but still inflamed: grip work only when
-  it doesn't hurt.
+- Grade 2 ankle sprain on 12 Nov 2026 (big oedema). No running in December except maybe
+  easy run-walks in the last week. Nothing that loads or angles the ankle: no bodyweight
+  leg exercises, no plank yet, no standing rows (rows chest-supported on the incline bench,
+  logged as "Rows"), curls only seated (preacher). Fine: standing overhead press (load
+  straight from above), sit-ups with the feet hooked (the hook sits on the lower leg).
+  Step down from the pull-up bar, never jump. Light deadlifts and hyperextensions planned
+  from mid-December if walking is pain-free; balance work on the injured foot at the end
+  of each session.
+- Hand cut (12 Nov) healed enough for grip work by late November.
 
 ## Principles
 - Week: Mon back & posterior chain, Tue hard run, Wed legs & core, Thu easy run,
@@ -52,6 +54,8 @@ Read this at the start of every planning session. Keep it current and short.
 - Blocks of 3 building weeks + 1 easier week ending in a test.
 - Start conservatively with lifts he hasn't trained for a while; better to add 2.5 kg a
   week than to miss sets.
+- When consistency dips, lower the bar instead of raising it: shorter sessions (~30 min,
+  4-5 familiar exercises) on fixed days.
 - Paces from the latest race result (half marathon 1:55:45 → 5 km ~5:00/km,
   tempo ~5:15-5:20/km); update after each test.
 
@@ -63,7 +67,10 @@ Read this at the start of every planning session. Keep it current and short.
 - Pull-up max and 5 km tests postponed. Last numbers before the injury: deadlift
   3x5 @ 75, squat 3x5 @ 72.5, rows 4x8 @ 47.5, incline bench 2x8 @ 45, pull-ups 6/7/8,
   tempo 5 km @ 4:59 (10 Nov, faster than the 5:20 target).
-- 16-30 Nov: no training until 21 Nov (travel 19-20), then upper body only (nothing
-  that loads the ankle from the side), A/B alternating every other day with meditation
-  days in between. Plan December once the ankle allows more; restart running in January
-  for Rennsteig.
+- 21-30 Nov: upper body only after the injury; only 21 Nov fully done, then partial
+  sessions; meditation twice (45 and 30 min) in the first days. Pull-ups still improved
+  (8/7/7 on 27 Nov), overhead press 5 @ 40.
+- December: ~30 min sessions Mon/Wed/Fri, "Press & pull" and "Back & core" alternating,
+  meditation days in between, Christmas 24-27 off. Deadlifts back from 14 Dec (60 kg,
+  +5 kg a session up to 70), hyperextensions from 11 Dec, run-walks 29 and 31 Dec.
+  Plan January (running restart for Rennsteig) after seeing how the run-walks go.
